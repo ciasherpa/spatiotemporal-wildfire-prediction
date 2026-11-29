@@ -5,16 +5,18 @@ Our extensions: tests whether temporal context, spatial context, fire history, s
 
 All scripts must be run from inside the Scripts folder.
 
+
 ### Prerequisites
 
 install the software and packages listed in the requirements.txt
 
 ### Installing
 
-Python 3.10, 3.11, or 3.12 (64-bit) -  should be compatible with the required libraries
+Python: 3.11 (64-bit) was used for all reported results -  the version should be compatible with the required libraries
 Git.
 Internet connection (for pip install; TensorFlow is a large download, allow 5 to 10 minutes).
 No GPU needed.
+
 
 ### Setup
 
@@ -23,14 +25,14 @@ No GPU needed.
 git clone https://github.com/<YOUR-USERNAME>/<YOUR-REPO>.git
 cd <YOUR-REPO>
 
-or
+-- or --
 
 Download as a ZIP file:
 Open the GitHub repository.
 Click the green Code button.
 Select Download ZIP.
 Extract the downloaded ZIP file.
-Open the extracted spatiotemporal-wildfire-prediction folder in VS Code.
+Open the extracted spatiotemporal-wildfire-prediction folder.
 
 # Step 2: Create a clean virtual environment
 
