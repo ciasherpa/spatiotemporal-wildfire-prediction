@@ -91,3 +91,6 @@ Robustness checks on the results (see the header of the file for details)
 
 command: python compare_results.py	
 Merges all result CSVs into one table
+
+
+All scripts write their results (CSV tables and predictions) to the Models_Output folder, which is created automatically on the first run.
