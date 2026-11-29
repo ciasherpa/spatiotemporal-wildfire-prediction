@@ -1,5 +1,5 @@
-*.pkl
-*.pyc
+.venv311/
+venv/
+.vscode/
 __pycache__/
-.DS_Store
-Model outputs/
+*.pyc
